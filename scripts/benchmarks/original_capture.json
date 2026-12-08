@@ -1,0 +1,128 @@
+{
+  "date_utc": "2026-12-08",
+  "base_revision": "0563c13277a156f046777381653d96c59698335d",
+  "worktree_state": "dirty",
+  "worktree_state_note": "The figure scripts and figure README were untracked during the original export. The base revision identifies the committed task code. The original script hashes identify the uncommitted capture and plotting code.",
+  "historical_evidence_revisions": {
+    "logs_exp/lorenzo/task_lift_cube/franka_hx5d20_report1.md": "84703a3324494aa59056ca03227d900bb3a7565a",
+    "logs_exp/lorenzo/task_lift_cube/franka_hx5d20_report3.md": "ce7f8346c3c95cf90c4a7319255cceaec22827be",
+    "logs_exp/lorenzo/tactile_lift/step3_evals_current_task.txt": "02d719d00b33196d8819c2191f53fcf938b5b29c"
+  },
+  "asset_revisions": {
+    "robot_asset": "src/contact_prediction_rl/assets/data/franka_hx5d20/franka_hx5d20.usd",
+    "robot_asset_lfs_sha256": "ff8bb763e4df9777df9b3b678bead30879f0383ebdfdd466e40333a3cdf10041",
+    "validated_grasp": "data/reorientation/grasps/hx5_d20_palm_up_v1.json",
+    "validated_grasp_git_revision": "8dcbe83348054eb76b143f529a6633ea50bd2908",
+    "nvidia_ground_asset_url_prefix": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1/Isaac/IsaacLab/Environments/Grid/default_ground_plane_checker_v1/",
+    "nvidia_ground_asset_note": "Hashes were measured in the existing download cache during finalisation. The ground geometry is hidden by the figure renderer.",
+    "nvidia_ground_cached_sha256": {
+      "default_ground_plane.usda": "8d86d2473acd68f6e4f3763c52347eee283b521303c56d29b8bd733c72811636",
+      "Materials/Textures/default_ground_plane_albedo.png": "2c41b1f063769715b3d74738abd3efa4078eabb95f6ada8e5d2b3bba29411b14",
+      "Materials/Textures/default_ground_plane_roughness.png": "a55248660ef2d82b15b9cf731d42b2580c160314be5ae4c13e27c773c2debf8c"
+    }
+  },
+  "environment_observed_during_finalisation": {
+    "python": "3.12.14",
+    "isaaclab": "3.0.0rc1",
+    "isaacsim": "6.1.0.0",
+    "newton": "1.5.2",
+    "warp-lang": "1.16.0",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.3",
+    "matplotlib": "3.10.8",
+    "pillow": "12.3.0",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "driver": "580.178.04",
+    "uv_lock_sha256": "2e6170c560d3763bbb724b762335a428d1711da6c303c05ab32981a06bf06df8"
+  },
+  "render_environment_overrides": {
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2"
+  },
+  "renders": {
+    "reaching": {
+      "source_revision": "0563c13277a156f046777381653d96c59698335d",
+      "script_sha256": "85176196411a33916a353343def2a81eb2babd1d3a4cb190d2ae68ff32e343c9",
+      "task": "ContactPredictionRl-Reach-Franka-HX5-D20-Right",
+      "state": "environment reset",
+      "checkpoint": null,
+      "seed": 42,
+      "grasp_snapshot_sha256": null,
+      "command": [
+        "/home/sami-osborn/Git/Robotics/contact_prediction_rl/.venv/bin/python",
+        "scripts/benchmarks/render_contact_task.py",
+        "reaching"
+      ],
+      "target_pose_world_m_wxyz": [
+        0.5688797235488892,
+        -0.06943275034427643,
+        0.26019665598869324,
+        -0.15017825365066528,
+        0.9886589646339417,
+        -6.564498278294195e-09,
+        -4.321565683085282e-08
+      ]
+    },
+    "lifting": {
+      "source_revision": "0563c13277a156f046777381653d96c59698335d",
+      "script_sha256": "85176196411a33916a353343def2a81eb2babd1d3a4cb190d2ae68ff32e343c9",
+      "task": "ContactPredictionRl-Lift-Block-Franka-HX5-D20-Right",
+      "state": "environment reset",
+      "checkpoint": null,
+      "seed": 42,
+      "grasp_snapshot_sha256": null,
+      "command": [
+        "/home/sami-osborn/Git/Robotics/contact_prediction_rl/.venv/bin/python",
+        "scripts/benchmarks/render_contact_task.py",
+        "lifting"
+      ]
+    },
+    "reorientation": {
+      "source_revision": "0563c13277a156f046777381653d96c59698335d",
+      "script_sha256": "85176196411a33916a353343def2a81eb2babd1d3a4cb190d2ae68ff32e343c9",
+      "task": "ContactPredictionRl-Reorientation-Train-HX5-D20-Right",
+      "state": "validated grasp reset",
+      "checkpoint": null,
+      "seed": 42,
+      "grasp_snapshot_sha256": "0b14236c169b398f66b0eb0100fe726cd71e83bf2c3e3d8abc0b478ec6a4fbe3",
+      "command": [
+        "/home/sami-osborn/Git/Robotics/contact_prediction_rl/.venv/bin/python",
+        "scripts/benchmarks/render_contact_task.py",
+        "reorientation"
+      ]
+    }
+  },
+  "resolved_env_yaml_sha256": {
+    "reaching": "f78280e89b46c0167eb0b022807d4a8344c40d3741b48f5749cb9f378aaa23f9",
+    "lifting": "9468dbd3930631f662f2c1728f12e2c7548dc7fd3b0137bbb1eaf2fa560c3594",
+    "reorientation": "76bcbd7b3183e202dc6792095f3a28a4d758800f6619e7edcdee57a2d7549285"
+  },
+  "plotting": {
+    "source_revision": "0563c13277a156f046777381653d96c59698335d",
+    "script_sha256": "433126d9a9a3e90831758e69823d03eeb213efe5e3bacd04d0075fe8f1bf570e",
+    "matplotlib": "3.10.8",
+    "command": [
+      "/home/sami-osborn/Git/Robotics/contact_prediction_rl/.venv/bin/python",
+      "scripts/benchmarks/plot_contact_benchmarks.py",
+      "all"
+    ],
+    "inputs": {
+      "outputs/contact_benchmarks/raw/franka_hx5d20_report1.md": "608f1140b8e0d339936fc60be898fafe35dc7c1664e5d4105990c4c62c65fa5a",
+      "outputs/contact_benchmarks/raw/franka_hx5d20_report3.md": "0d59f41b7301fa6604aa4e3c98b28ab914217e94452982b56118df90e945de12",
+      "outputs/contact_benchmarks/raw/step3_evals_current_task.txt": "8f9433dc004473118952edc44d0868ae3a4f64747f96833328309b3041897b7c",
+      "outputs/contact_benchmarks/contact_lifting_task.png": "006091d0fb3c98d690a3b8de1d941831a0523735af79fe26fad68f0c2c693f28",
+      "outputs/contact_benchmarks/contact_reaching_task.png": "7e91133ea12eacde8d9b8efba127d7cc9198cfa72895ec5264d9fcd07808c155",
+      "outputs/contact_benchmarks/contact_reorientation_task.png": "a43fc9886311a3f9a44df476c2d7d895480ea1e8e931998fa0ab7b8942ea5a98"
+    }
+  },
+  "export_sha256": {
+    "action_space_seed_comparison.pdf": "227539ef053df54dc9991c701aecdc51c8b0a651d3f41f6ec710003fc3d7009f",
+    "auxiliary_reconstruction_comparison.pdf": "05a405cb82352519a5fcfa0556127b1aef5891a09e70419aecd05fdec3be885c",
+    "contact_benchmark_results.csv": "a65374f6eb4b1ce482b6fc98a1b59c980572466229ede5b4a56492596d6db135",
+    "contact_benchmarks.pdf": "d737219cbf44b566066ad728cce95ede92f4b5f2259239802f3fe1bba1ef3ce4",
+    "contact_lifting_task.png": "006091d0fb3c98d690a3b8de1d941831a0523735af79fe26fad68f0c2c693f28",
+    "contact_reaching_task.png": "7e91133ea12eacde8d9b8efba127d7cc9198cfa72895ec5264d9fcd07808c155",
+    "contact_reorientation_task.png": "a43fc9886311a3f9a44df476c2d7d895480ea1e8e931998fa0ab7b8942ea5a98",
+    "contact_task_montage.png": "431b4b153ff1bb2596d0eec47d30f5634b9e79567843bbc5450b2d1fd59608a3"
+  }
+}

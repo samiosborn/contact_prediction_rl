@@ -1,0 +1,179 @@
+{
+  "schema": "tactile-hub-artifact-pointer",
+  "schema_version": 1,
+  "repository": "samiosborn/contact_prediction_rl",
+  "repo_type": "model",
+  "source_repository": "samiosborn/contact_prediction_rl",
+  "provenance": "scripts/benchmarks/README.md; scripts/benchmarks/original_capture.json; Hub bundle provenance.json",
+  "generator_revision": "068427fb6768929eb990148fd3733ddd5e93ffcb",
+  "original_base_revision": "0563c13277a156f046777381653d96c59698335d",
+  "original_worktree_state": "dirty",
+  "regeneration_command": "See scripts/benchmarks/README.md at 068427fb6768929eb990148fd3733ddd5e93ffcb (render_contact_task.py reaching|lifting|reorientation; plot_contact_benchmarks.py all)",
+  "files": [
+    {
+      "path": "REPRODUCE.md",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/REPRODUCE.md",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "919d0a195aab4d8a3bcd71504dcae2c40a086b4548cb687f8b6dff1373a5bde4",
+      "size_bytes": 1280,
+      "description": "Regeneration instructions and verification summary"
+    },
+    {
+      "path": "action_space_seed_comparison.pdf",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/action_space_seed_comparison.pdf",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "227539ef053df54dc9991c701aecdc51c8b0a651d3f41f6ec710003fc3d7009f",
+      "size_bytes": 18627,
+      "description": "Historical hand-control training seed-count matrix (Report 3); small sample"
+    },
+    {
+      "path": "auxiliary_reconstruction_comparison.pdf",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/auxiliary_reconstruction_comparison.pdf",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "05a405cb82352519a5fcfa0556127b1aef5891a09e70419aecd05fdec3be885c",
+      "size_bytes": 19688,
+      "description": "Historical auxiliary reconstruction evaluation matrix (step-3 log at 02d719d); does not establish a contact-prediction benefit"
+    },
+    {
+      "path": "contact_benchmark_results.csv",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/contact_benchmark_results.csv",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "a65374f6eb4b1ce482b6fc98a1b59c980572466229ede5b4a56492596d6db135",
+      "size_bytes": 7178,
+      "description": "Data behind the seed matrices and historical results; blank fields are unknown"
+    },
+    {
+      "path": "contact_benchmarks.pdf",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/contact_benchmarks.pdf",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "d737219cbf44b566066ad728cce95ede92f4b5f2259239802f3fe1bba1ef3ce4",
+      "size_bytes": 918008,
+      "description": "Combined presentation figure: simulator reset-state task illustrations (reaching, lifting, palm-up reorientation) with a historical hand-control seed-count summary line"
+    },
+    {
+      "path": "contact_lifting_task.png",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/contact_lifting_task.png",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "006091d0fb3c98d690a3b8de1d941831a0523735af79fe26fad68f0c2c693f28",
+      "size_bytes": 309951,
+      "description": "Simulator reset-state render of the block-lifting task (seed 42); not a policy rollout"
+    },
+    {
+      "path": "contact_reaching_task.png",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/contact_reaching_task.png",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "7e91133ea12eacde8d9b8efba127d7cc9198cfa72895ec5264d9fcd07808c155",
+      "size_bytes": 174079,
+      "description": "Simulator reset-state render of the reaching task (seed 42); not a policy rollout"
+    },
+    {
+      "path": "contact_reorientation_task.png",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/contact_reorientation_task.png",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "a43fc9886311a3f9a44df476c2d7d895480ea1e8e931998fa0ab7b8942ea5a98",
+      "size_bytes": 402352,
+      "description": "Validated palm-up grasp reset for reorientation (seed 42); feasibility illustration, not a policy rollout"
+    },
+    {
+      "path": "contact_task_montage.png",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/contact_task_montage.png",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "431b4b153ff1bb2596d0eec47d30f5634b9e79567843bbc5450b2d1fd59608a3",
+      "size_bytes": 935471,
+      "description": "Montage of the three task renders"
+    },
+    {
+      "path": "original_capture.json",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/original_capture.json",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "0949691d66432c42fc2d3c18c1c5da1a8ccb3e1750d3f775dd0aee9208347ae5",
+      "size_bytes": 6740,
+      "description": "Unchanged original capture manifest (dirty worktree at 0563c13)"
+    },
+    {
+      "path": "provenance.json",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/provenance.json",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "b8ba33534d85cf54086609b69615fd607100e02a8b083554d8f58f11bda9746e",
+      "size_bytes": 4773,
+      "description": "Archive-time verification findings, interpretation and limitations"
+    },
+    {
+      "path": "raw/franka_hx5d20_report1.md",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/raw/franka_hx5d20_report1.md",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "608f1140b8e0d339936fc60be898fafe35dc7c1664e5d4105990c4c62c65fa5a",
+      "size_bytes": 23577
+    },
+    {
+      "path": "raw/franka_hx5d20_report3.md",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/raw/franka_hx5d20_report3.md",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "0d59f41b7301fa6604aa4e3c98b28ab914217e94452982b56118df90e945de12",
+      "size_bytes": 12736
+    },
+    {
+      "path": "raw/lifting_env.yaml",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/raw/lifting_env.yaml",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "9468dbd3930631f662f2c1728f12e2c7548dc7fd3b0137bbb1eaf2fa560c3594",
+      "size_bytes": 32124
+    },
+    {
+      "path": "raw/lifting_render.json",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/raw/lifting_render.json",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "66067ec48a06e9918871f6ed4eb559960ec362bcc9363ec216d82d42a626246e",
+      "size_bytes": 481
+    },
+    {
+      "path": "raw/plot_all.json",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/raw/plot_all.json",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "f777ac0c1410537bf2694ecc4dc55c000cb3cc4f9a682144db2caec854d17d9d",
+      "size_bytes": 1144
+    },
+    {
+      "path": "raw/reaching_env.yaml",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/raw/reaching_env.yaml",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "f78280e89b46c0167eb0b022807d4a8344c40d3741b48f5749cb9f378aaa23f9",
+      "size_bytes": 24639
+    },
+    {
+      "path": "raw/reaching_render.json",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/raw/reaching_render.json",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "e4d867974dbb2be15bec6bde234b9f85a861e3b1a13e73e30d10cc14783b69be",
+      "size_bytes": 694
+    },
+    {
+      "path": "raw/reorientation_env.yaml",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/raw/reorientation_env.yaml",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "76bcbd7b3183e202dc6792095f3a28a4d758800f6619e7edcdee57a2d7549285",
+      "size_bytes": 60575
+    },
+    {
+      "path": "raw/reorientation_render.json",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/raw/reorientation_render.json",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "74a2db636224ae66c434fe9087df174cef2b21a5efa38e32b3930eed99b0022c",
+      "size_bytes": 555
+    },
+    {
+      "path": "raw/step3_evals_current_task.txt",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/raw/step3_evals_current_task.txt",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "8f9433dc004473118952edc44d0868ae3a4f64747f96833328309b3041897b7c",
+      "size_bytes": 25042
+    },
+    {
+      "path": "bundle-manifest.json",
+      "hub_path": "experimental/evidence/contact_benchmarks_2026-12-08_v1/bundle-manifest.json",
+      "revision": "42dc65da9edd16fa9088a66e7d88a48dbc4b6acb",
+      "sha256": "453de27be1f77cf4c068dc1dfea35e1261336ef9a9909219acc836f8c2ef927a",
+      "size_bytes": 3259
+    }
+  ]
+}
