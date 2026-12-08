@@ -31,10 +31,21 @@ The audit covered `main`, `sami`, `origin/feat/tactile-lift`, and the available 
 
 ## Checkpoint recovery
 
-The workspace search found smoke checkpoints (`model_0.pt` through `model_2.pt`) and historical summaries. The known lifting checkpoint and reported videos were absent from the local repository and checked archive locations. The accessible Hugging Face account exposed the separate tactile-adaptation repository and no matching contact-prediction repository. Hugging Face file-path searches in the accessible [tactile-adaptation repository](https://huggingface.co/samiosborn/tactile-adaptation-rl) returned no matches for the historical lift, reach or reconstruction run names. The historical training workstation lacks an identified accessible endpoint in this workspace, so availability there remains unverified.
+The workspace search found smoke checkpoints (`model_0.pt` through `model_2.pt`) and historical summaries. The known lifting checkpoint and reported videos were absent from the local repository and checked archive locations. At the time of that search the accessible Hugging Face account exposed the separate tactile-adaptation repository and no matching contact-prediction repository; this repository's private archive was created afterwards and holds no historical checkpoints. Hugging Face file-path searches in the accessible [tactile-adaptation repository](https://huggingface.co/samiosborn/tactile-adaptation-rl) returned no matches for the historical lift, reach or reconstruction run names. The historical training workstation lacks an identified accessible endpoint in this workspace, so availability there remains unverified.
 
 The smallest recovery request to the experiment owner is the successful historical reach RSL-RL run directory and the exact selected block-lift run above, or their original demonstration videos with traceable checkpoint IDs. For exact replay recover the checkpoint, env/agent YAML, command, Git revision and diff, simulator versions, and original evaluation stdout or episode data. For the reconstruction audit, recover the model filename and run metadata for the twelve recorded evaluations, starting with the two successful run IDs in the CSV. Preserve recovered files under ignored `logs/` or `outputs/`, then use the historical RSL-RL playback/evaluator at the recovered revision with the recovered parameters. Preserve archived episodes alongside any new deterministic evaluations.
 
+## Archive
+
+The original 8 December export is archived in this repository's private Hugging Face model repository `samiosborn/contact_prediction_rl` under `experimental/evidence/contact_benchmarks_2026-12-08_v1/` at immutable commit `42dc65da9edd16fa9088a66e7d88a48dbc4b6acb`. The bundle holds the eight exports, the ten-file `raw/` provenance subset, the unchanged [original capture manifest](original_capture.json), an archive-time `provenance.json`, `REPRODUCE.md` and `bundle-manifest.json`. [`artifacts.json`](artifacts.json) pins every file by path, revision, size and SHA-256. All 22 files were restored from a fresh cache and verified. Restore into an ignored directory:
+
+```bash
+uv run --no-project --with huggingface_hub==1.16.1 python -I scripts/maintenance/hub_artifacts.py \
+  fetch scripts/benchmarks/artifacts.json --into outputs/hub-restore/contact_benchmarks [--file contact_benchmarks.pdf]
+```
+
+A rerun of the committed generator reproduced the three PNGs, the montage and the CSV byte for byte. The three PDFs differ only because each original contains the Info entry `/CreationDate (D:20261208102357+01'00')`, which the rerun omitted; removing it and adjusting `startxref` makes them identical. The archive holds the original bytes. See [docs/artifacts.md](../../docs/artifacts.md).
+
 ## Presentation handoff
 
-On the receiving branch `feat/2026-12-09-research-presentation`, place `outputs/contact_benchmarks/contact_benchmarks.pdf` at `knowledge/phd/presentations/research_presentation/2026-12-09/figures/contact_prediction/contact_benchmarks.pdf` in `personal-ai`. This is the file referenced by the current slide. The other panels and CSV are independent report assets; there are no existing slide references for them.
+`personal-ai` retrieves `contact_benchmarks.pdf` directly from the archive using the coordinates in `artifacts.json` and stores it at `knowledge/phd/presentations/research_presentation/2026-12-09/figures/contact_prediction/contact_benchmarks.pdf` (SHA-256 `d737219cbf44b566066ad728cce95ede92f4b5f2259239802f3fe1bba1ef3ce4`, 918008 bytes). This is the file referenced by the current slide. The other panels and CSV are independent report assets; there are no existing slide references for them.
